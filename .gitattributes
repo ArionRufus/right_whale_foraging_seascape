@@ -1,0 +1,2 @@
+/Users/andeolbourgouin/Library/CloudStorage/OneDrive-UniversitéLaval/travail/0_these/1_foraging_areas/data_and_code/2_aggregation/mindz_outputs/LH0_2017_02_04_traj.nc filter=lfs diff=lfs merge=lfs -text
+2_aggregation/mindz_outputs/LH0_2017_02_04_traj.nc filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,7 @@
+20170528_193203_20170928_200038_UTC_Platform_Teleost_Survey_Teleost2017.csv filter=lfs diff=lfs merge=lfs -text
+20170829_092730_20171115_161846_UTC_Platform_Twin[[:space:]]Otter_Survey_NARW_2017.csv filter=lfs diff=lfs merge=lfs -text
+20180410_155125_20181125_201024_UTC_Platform_337[[:space:]]JOD_337[[:space:]]YOB_Partenavia_Twin[[:space:]]Otter_Survey_NARW_2018.csv filter=lfs diff=lfs merge=lfs -text
+20190429_110432_20191104_211717_UTC_Platform_Cessna[[:space:]]337[[:space:]]YOB[[:space:]]337[[:space:]]ZWF_Survey_NARW_2019.csv filter=lfs diff=lfs merge=lfs -text
+11:52[[:space:]]20200425_161233_20201115_194750_UTC_Platform_Twin[[:space:]]Otter_337[[:space:]]YOB_337[[:space:]]ZWF_Survey_NARW_2020.csv filter=lfs diff=lfs merge=lfs -text
+20200425_161233_20201115_194750_UTC_Platform_Twin[[:space:]]Otter_337[[:space:]]YOB_337[[:space:]]ZWF_Survey_NARW_2020.csv filter=lfs diff=lfs merge=lfs -text
+LH0_2017_02_04_traj.nc filter=lfs diff=lfs merge=lfs -text
